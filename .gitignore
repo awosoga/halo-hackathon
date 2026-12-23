@@ -1,0 +1,12 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# HALO/Spiideo data: contest use only, never commit
+*.zip
+*.parquet
+/halo-2027-parquet-sample/
+/halo-2027-parquet/
+/derived/
+/bdc/
